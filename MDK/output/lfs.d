@@ -1,0 +1,11 @@
+.\output\lfs.o: ..\Components\gd25qxx\lfs.c
+.\output\lfs.o: .\RTE\_McuSTUDIO_F470VET6\Pre_Include_Global.h
+.\output\lfs.o: ..\Components\gd25qxx\lfs.h
+.\output\lfs.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\lfs.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\lfs.o: ..\Components\gd25qxx\lfs_util.h
+.\output\lfs.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\lfs.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\output\lfs.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\lfs.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+.\output\lfs.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

@@ -1,0 +1,5 @@
+队伍编号：2025400268
+系统开发环境：keil5为MDK-ARM 5.25以上版本，最好为最新版本。
+注：1.运行该工程需要在文件中2025400268-code-郑州铁路职业技术学院下pack文件下perf_counter-CMSIS-Pack文件xiacmsis-pack文件下GorgonMeducer.perf_counter.2.3.3.pack该安装包下载pack才能使用。
+2.cmsis环境为5.4.0
+3，使用标准库进行开发

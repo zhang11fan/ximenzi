@@ -1,0 +1,11 @@
+.\output\storage_app.o: ..\sysFunction\storage_app.c
+.\output\storage_app.o: .\RTE\_McuSTUDIO_F470VET6\Pre_Include_Global.h
+.\output\storage_app.o: ..\sysFunction\storage_app.h
+.\output\storage_app.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\storage_app.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\storage_app.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\storage_app.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\storage_app.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\storage_app.o: ..\sysFunction\../Components/fatfs/ff.h
+.\output\storage_app.o: ..\sysFunction\../Components/fatfs/integer.h
+.\output\storage_app.o: ..\sysFunction\../Components/fatfs/ffconf.h

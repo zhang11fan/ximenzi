@@ -1,0 +1,10 @@
+.\output\perf_counter.o: C:/Keil_v5/GorgonMeducer/perf_counter/2.4.0/perf_counter.c
+.\output\perf_counter.o: .\RTE\_McuSTUDIO_F470VET6\Pre_Include_Global.h
+.\output\perf_counter.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\perf_counter.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\perf_counter.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\perf_counter.o: C:\Keil_v5\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h
+.\output\perf_counter.o: C:\Keil_v5\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h
+.\output\perf_counter.o: C:/Keil_v5/GorgonMeducer/perf_counter/2.4.0/perf_counter.h
+.\output\perf_counter.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\perf_counter.o: C:/Keil_v5/GorgonMeducer/perf_counter/2.4.0/perfc_port_default.h
